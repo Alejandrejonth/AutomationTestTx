@@ -8,7 +8,7 @@ import time
 # --- CONFIGURACIÓN ---
 URL = "http://10.10.25.68/tcu-html/index.html"
 USER = "admin"
-PASS = "harris2009"
+PASS = "*******"
 
 def get_text_by_id(driver, wait, element_id, label):
     """Busca un elemento, extrae su texto y lo imprime."""
